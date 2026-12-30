@@ -1,7 +1,7 @@
 // swift-tools-version:5.9
 import PackageDescription
 
-let bnbPackageVersion: Version = "1.18.7"
+let bnbPackageVersion: Version = "1.19.0"
 
 let package = Package(
     name: "BNBLightSourceDetector",
@@ -31,8 +31,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BNBLightSourceDetector",
-            url: "https://d2cm7wtcqqw29.cloudfront.net/1.18.7/BNBLightSourceDetector.zip",
-            checksum: "2f67d80480fbbdb8f3f80e13246577aa067eef9de56ec41aa16f2a5412894b49"
+            url: "https://d2cm7wtcqqw29.cloudfront.net/1.19.0/BNBLightSourceDetector.zip",
+            checksum: "98c12f4320ad0fde5640cd533ddb8395649622756efb273d8e0c40e9c79dd942"
         ),
         .target(
             name: "BNBLightSourceDetector_BNBSdkCore",
